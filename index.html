@@ -1,0 +1,8 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Geisel Library · UC San Diego</title>
+<script>
+const small = matchMedia('(max-width: 760px), (pointer: coarse)').matches
+location.replace((small ? './mobile/' : './desktop/') + location.search + location.hash)
+</script>
+<a href="./desktop/">Desktop</a> · <a href="./mobile/">Mobile</a></html>
