@@ -76,7 +76,7 @@ window.finishCampus=async function(T,mobile,images){
      diffuseColor.rgb*=leafTone;`).replace('#include <normal_fragment_begin>',`#include <normal_fragment_begin>
      vec3 N=inverseTransformDirection(normal,viewMatrix)*faceDirection;
      N=normalize(vec3(N.x*.48, .82+abs(N.y)*.38, N.z*.48));
-     normal=normalize(mat3(viewMatrix)*N);`)
+     normal=normalize(mat3(viewMatrix)*N);`).replace('vec3 totalSpecular = reflectedLight.directSpecular + reflectedLight.indirectSpecular;', 'vec3 totalSpecular = (reflectedLight.directSpecular + reflectedLight.indirectSpecular)*0.08;')
    }
   }
   if(n==='sideroxylon'){
